@@ -33,6 +33,7 @@ Y Combinator (YC) is a startup accelerator founded in 2005 in the United States.
 - [YC interview guide](https://www.ycombinator.com/interviews) - What the ten-minute interview is like and how to prepare.
 - [Requests for Startups](https://www.ycombinator.com/rfs) - Ideas the partners would like to see someone work on.
 - [Why to not not start a startup](https://paulgraham.com/notnot.html) - The usual reasons people hold back, answered one by one.
+- [YCRoaster](https://www.ycroaster.com) - A free tool that reviews a YC application and gives feedback on the answers.
 
 ## What YC teaches, free
 
